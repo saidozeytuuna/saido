@@ -1,0 +1,114 @@
+// 1. Object Literals
+const student = { name: "Amina", age: 20, course: "Data Science" };
+console.log(student);
+
+const car = { brand: "Toyota", model: "Corolla", year: 2020 };
+console.log(car);
+
+const mobile = { company: "Samsung", storage: "128GB", battery: "85%" };
+console.log(mobile);
+
+// 2. Constructor Functions
+function Employee(name, salary, role) {
+  this.name = name;
+  this.salary = salary;
+  this.role = role;
+}
+console.log(new Employee("Khalid", 500, "Manager"));
+
+function Product(productName, price, inStock) {
+  this.productName = productName;
+  this.price = price;
+  this.inStock = inStock;
+}
+console.log(new Product("Laptop", 1200, true));
+
+function Book(title, author, pages) {
+  this.title = title;
+  this.author = author;
+  this.pages = pages;
+}
+console.log(new Book("JavaScript Basics", "John Doe", 250));
+
+// 3. ES6 Classes
+class Teacher {
+  constructor() {
+    this.name = "Fatima";
+    this.subject = "Math";
+    this.experience = 5;
+  }
+}
+console.log(new Teacher());
+
+class BankAccount {
+  constructor() {
+    this.accountNumber = "AC12345";
+    this.ownerName = "Abdirahman";
+    this.balance = 3000;
+  }
+}
+console.log(new BankAccount());
+
+class Animal {
+  constructor() {
+    this.type = "Cat";
+    this.color = "White";
+    this.age = 2;
+  }
+}
+console.log(new Animal());
+
+// 4. Access & Update
+const laptop = { brand: "Dell", ram: "8GB", price: 700 };
+console.log(laptop.brand);
+laptop.ram = "16GB";
+console.log(laptop);
+
+const user = { username: "Ali2025", email: "ali@example.com", age: 22 };
+console.log(user.email);
+user.email = "ali.new@example.com";
+console.log(user);
+
+const room = { roomNumber: 105, price: 50, type: "Single" };
+console.log(room.price);
+room.price = 40;
+console.log(room);
+
+// 5. Add New Keys
+const car2 = { brand: "Honda", model: "Civic", year: 2019 };
+car2.owner = "Omar";
+car2["last-service-date"] = "2025-01-01";
+console.log(car2);
+
+const student2 = { name: "Maryam", grade: "A", school: "Afbaro Academy" };
+student2.age = 18;
+student2["favorite-subject"] = "Physics";
+console.log(student2);
+
+const item = { itemName: "Milk", price: 2, category: "Food" };
+item.quantity = 30;
+item["discount-percentage"] = 10;
+console.log(item);
+
+// 6. Iterate Objects
+const menu = { burger: 5, pizza: 8, juice: 3 };
+for (let i in menu) console.log(i, menu[i]);
+
+const city = { population: 500000, mayor: "Hassan", area: "200 sq km" };
+for (let i in city) console.log(i, city[i]);
+
+const schedule = { math: "8:00 AM", english: "10:00 AM", science: "1:00 PM" };
+for (let i in schedule) console.log(i, schedule[i]);
+
+// 7. JSON
+const movie = { title: "Inception", duration: "2h 30m", rating: 9 };
+console.log(JSON.stringify(movie));
+
+const jsonStr = '{"name":"Sara","age":25,"country":"Kenya"}';
+const obj = JSON.parse(jsonStr);
+console.log(obj.name, obj.age, obj.country);
+
+const weather = { temperature: 32, humidity: "70%", condition: "Sunny" };
+const jsonWeather = JSON.stringify(weather);
+const finalObj = JSON.parse(jsonWeather);
+console.log(finalObj);
